@@ -1,8 +1,8 @@
 class Vaultshare < Formula
   desc "Offline secret backup split into recovery shares"
   homepage "https://github.com/yacasper/vaultshare"
-  url "https://github.com/yacasper/vaultshare/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "be6c752a1ecd41b4bbb937534b7d459605e1a3fc43f39519374e19261d870b6d"
+  url "https://github.com/yacasper/vaultshare/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "1b2cbed3c45ab710f744d1ac45978bb696a38f5cc3fa4cbf39ecb0614ed692df"
   license all_of: ["Apache-2.0", "BSD-3-Clause", "MPL-2.0"]
 
   depends_on "go" => :build
